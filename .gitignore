@@ -1,0 +1,12 @@
+*.log
+yarn.lock
+package-lock.json
+node_modules
+.idea
+.DS_Store
+tst-rtry.js
+.VSCodeCounter/
+esm
+lib
+nohup.out
+nohup.out
